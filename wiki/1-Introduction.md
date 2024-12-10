@@ -32,7 +32,7 @@ service-account 는 사용자의 계정 정보를 관리하는 서비스입니�
 
 ## ERD
 
-![](/assets/images/account.png)
+![account](https://github.com/user-attachments/assets/d6e7ea7e-0c04-43d2-8de1-5507559d0cbe)
 
 ## 프로젝트 구조
 
